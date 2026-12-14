@@ -14,6 +14,7 @@ INSERT INTO siswa (nis, nama, kelas, alamat) VALUES
 ('2401002', 'Siti Aisyah', 'XI RPL 1', 'Jl. Cihampelas No. 25, Bandung'),
 ('2401003', 'Budi Santoso', 'XI RPL 2', 'Jl. Dago No. 7, Bandung');
 
+
 koneksi.php
 <?php
 $host = "localhost";
@@ -28,6 +29,7 @@ if (!$conn) {
 }
 
 mysqli_set_charset($conn, "utf8mb4");
+
 
 index.php
 <?php
@@ -108,6 +110,7 @@ if ($keyword !== "") {
 </body>
 </html>
 
+
 tambah.php
 <?php
 include "koneksi.php";
@@ -187,6 +190,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     </div>
 </body>
 </html>
+
 
 edit.php
 <?php
@@ -286,6 +290,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 </body>
 </html>
 
+
 hapus.php
 <?php
 include "koneksi.php";
@@ -301,6 +306,7 @@ if ($id > 0) {
 
 header("Location: index.php");
 exit;
+
 
 
 style.css
